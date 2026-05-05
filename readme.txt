@@ -1,6 +1,6 @@
-=== FreshRank - Instant Feedback for Better Content ===
+=== FreshRank AI – SEO & GEO Content Optimizer for ChatGPT & Claude ===
 Contributors: themeisle
-Tags: seo, content analysis, content optimization, geo, content updates
+Tags: seo, ai seo, geo, content optimization, llm
 Requires at least: 5.0
 Tested up to: 6.8
 Requires PHP: 7.4
@@ -8,7 +8,7 @@ Stable tag: 0.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-AI-powered content analysis for SEO & GEO optimization. Analyze your content for search engines AND AI platforms like ChatGPT and Claude.
+AI-powered content analysis for SEO & GEO optimization. Audit your WordPress content for search engines and AI platforms like ChatGPT and Claude.
 
 == Description ==
 
