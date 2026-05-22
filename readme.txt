@@ -1,6 +1,6 @@
 === FreshRank AI – SEO & GEO Content Optimizer for ChatGPT & Claude ===
 Contributors: themeisle
-Tags: seo, ai seo, geo, content optimization, llm
+Tags: seo, ai seo, geo, content optimization, connector
 Requires at least: 5.0
 Tested up to: 7.0
 Requires PHP: 7.4
