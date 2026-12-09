@@ -2,7 +2,7 @@
 Contributors: themeisle
 Tags: seo, ai seo, geo, content optimization, connector
 Requires at least: 5.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
 Stable tag: 0.0.1
 License: GPLv2 or later
